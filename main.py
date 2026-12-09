@@ -7,6 +7,8 @@ give for being late to work — to /output/entry.txt.
 Stdlib only. No network, no input files, no secrets.
 """
 
+# The punchline works because the AI stalls itself: it asks for feedback, then obeys it.
+
 import os
 
 ENTRY = "Sorry I'm late \u2014 I was ready at 9, but then I asked myself for feedback and I had notes."
